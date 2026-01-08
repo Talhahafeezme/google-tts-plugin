@@ -1,0 +1,29 @@
+.brexil-active-reading {
+    background-color: #fff3cd !important;
+    color: #000 !important;
+    border-radius: 4px;
+    padding: 2px 4px;
+    transition: all 0.3s ease;
+    border-bottom: 2px solid #ffc107;
+    animation: brexilPulse 2s infinite;
+}
+
+@keyframes brexilPulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.7; }
+    100% { opacity: 1; }
+}
+
+#brexil-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#brexil-menu span:hover {
+    color: #3498db;
+    transform: scale(1.1);
+}
